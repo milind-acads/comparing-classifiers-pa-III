@@ -53,7 +53,6 @@ Comparing these results, the **SVM** model achieved the highest test accuracy of
 
 Potential next steps for this project could include:
 
-*   Exploring other evaluation metrics (Precision, Recall, F1-score) to better assess performance, especially for the minority class.
 *   Investigating more advanced feature engineering techniques.
 *   Experimenting with other classification algorithms.
 *   Performing more extensive hyperparameter tuning.
